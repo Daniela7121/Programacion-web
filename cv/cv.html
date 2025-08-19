@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CurriculumDaniela Camargo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <div class="contenedor">
+
+    <header class="header fade-in">
+      <div class="perfil">
+        <img src="foto.jpeg" alt="Daniela Camargo Gonzalez" class="foto" />
+        <div class="perfil-info">
+          <h1>Daniela Camargo Gonzalez</h1>
+          <p><i class="fa-solid fa-globe"></i> Mexicana • 21 años</p>
+          <p><i class="fa-solid fa-phone"></i> +52 33 2038 8378</p>
+          <p><i class="fa-brands fa-github"></i> 
+            <a href="https://github.com/">daniela-camargo</a>
+          </p>
+          <p><i class="fa-brands fa-instagram"></i> 
+            <a href="https://www.instagram.com/?flo=true">@danicgcamargogonzalez</a>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+
+      <aside class="lateral">
+
+        <section class="fade-in">
+          <h2><i class="fa-solid fa-graduation-cap"></i> Educación</h2>
+          <ul>
+            <li>Bachillerato (2022)<br><em>En prepa 8</em></li>
+            <li>En curso Licenciatura en ingenieria en informatica (en curso)<br><em> Universidad de Guadalajara</em></li>
+          </ul>
+        </section>
+
+        <section class="fade-in delay-1">
+          <h2><i class="fa-solid fa-lightbulb"></i> Habilidades</h2>
+          <ul class="skill-list">
+            <li>
+              Comunicación
+              <div class="skill-bar"><div class="skill-level" style="--level:90%"></div></div>
+              <span>90%</span>
+            </li>
+            <li>
+              Trabajo en equipo
+              <div class="skill-bar"><div class="skill-level" style="--level:85%"></div></div>
+              <span>85%</span>
+            </li>
+            <li>
+              Resolución de problemas
+              <div class="skill-bar"><div class="skill-level" style="--level:95%"></div></div>
+              <span>95%</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="fade-in delay-2">
+          <h2><i class="fa-solid fa-laptop-code"></i> Software</h2>
+          <ul>
+            <li>Paqueteria Office — 90%</li>
+            <li>Paqueteria Corel — 85%</li>
+            <li>VS Code — 30%</li>
+            <li>SQL — 45%</li>
+            <li>Python — 50%</li>
+            <li>Html — 60%</li>
+            <li>CSS — 60%</li>
+            <li>C — 40%</li>
+            <li>github — 30%</li>
+          </ul>
+        </section>
+
+        <section class="fade-in delay-3">
+          <h2><i class="fa-solid fa-language"></i> Idiomas</h2>
+          <ul>
+            <li>Español — 100%</li>
+            <li>Inglés — 30%</li>
+          </ul>
+        </section>
+
+        <section class="fade-in delay-4">
+          <h2><i class="fa-solid fa-heart"></i> Intereses</h2>
+          <p>Algoritmos<br>Lenguajes de programación<br>Lectura</p>
+        </section>
+      </aside>
+
+      <section class="contenido">
+
+        <section class="fade-in delay-1">
+          <h2><i class="fa-solid fa-briefcase"></i> Experiencia Laboral</h2>
+          <div class="card">
+            <h3>Maestra de informatica (2022–Presente)</h3>
+            <p>Enseñanza de programación y habilidades digitales a estudiantes de secundaria.</p>
+          </div>
+        </section>
+
+        <section class="fade-in delay-2">
+          <h2><i class="fa-solid fa-diagram-project"></i> Proyectos</h2>
+          <div class="card">
+            <h3>Sistema de monitoreo para transporte de insumos medicos.</h3>
+            <p>Desarrollo de una aplicacion de escritorio para rastrear el envío de insumos médicos, asegurando la entrega oportuna y eficiente.</p>
+          </div>
+          <div class="card">
+            <h3>Sistema de gestion de hospital.</h3>
+            <p>Desarrollo de un sistema integral para la gestión de pacientes, historiales médicos y recursos hospitalarios.</p>
+          </div>
+        </section>
+
+        <section class="fade-in delay-3">
+          <h2><i class="fa-solid fa-user-check"></i> Referencias</h2>
+          <div class="card">
+            <p><strong>Miguel Arvizu</strong><br>
+            Director.<br>
+            +52 33 8765 4321<br>
+            miguel.arvizu@gmail.com</p>
+          </div>
+          <div class="card">
+            <p><strong>Gabriel Castillo</strong><br>
+            Amigo, Universidad de Guadalajara<br>
+            +52 33 5678 1234<br>
+            gabriel.castillo@udg.mx</p>
+          </div>
+        </section>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const options = { threshold: 0.2 };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.classList.add('appear');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+
+</body>
+</html>
