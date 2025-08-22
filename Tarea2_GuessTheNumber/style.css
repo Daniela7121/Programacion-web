@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 0.5s ease;
+}
+
+h1 {
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+#game-container {
+  background-color: rgba(0,0,0,0.6);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: background-color 0.5s ease;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+input[type="number"] {
+  width: 80px;
+  padding: 8px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  background-color: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+button:hover {
+  background-color: #ffc107;
+  transform: scale(1.05);
+}
+
+#message {
+  margin-top: 10px;
+  font-size: 1.1em;
+  font-weight: bold;
+  min-height: 24px;
+}
+
+#history {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.attempt-card {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 6px 10px;
+  margin: 5px;
+  border-radius: 8px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.attempt-card.correct {
+  background-color: #28a745;
+  transform: scale(1.2);
+}
+
+.attempt-card.too-low {
+  background-color: #17a2b8;
+}
+
+.attempt-card.too-high {
+  background-color: #dc3545;
+}
+
+#restartBtn {
+  margin-top: 15px;
+  background-color: #ffc107;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-weight: bold;
+}
